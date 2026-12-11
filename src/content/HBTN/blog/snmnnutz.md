@@ -1,6 +1,6 @@
 ---
 title: sn'm'nnutz
-date: 2021-12-10T17:19:21-08:00
+date: 2026-12-11T14:17:21-08:00
 draft: false
 tags:
   - nuts
